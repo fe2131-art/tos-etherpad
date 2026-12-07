@@ -1,0 +1,56 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: etherpad/etherpad:3.3.22
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # /opt/etherpad-lite/var is where the server keeps its state:
+      # the dirty database var/dirty.db (the default dbType is
+      # "dirty", filename var/dirty.db in the shipped
+      # settings.json) holds every pad's content and revision
+      # history. Mounting the TOS data folder here keeps all pads
+      # across restarts and upgrades. An empty folder is safe: the
+      # server creates dirty.db on first boot (verified live, see
+      # the research file). No other volume is needed: settings
+      # come from the shipped settings.json (env-var driven, e.g.
+      # PORT/IP/DB_TYPE) and plugins live inside the image.
+      - /Volume1/DockerAppData/__APP_ID__/data:/opt/etherpad-lite/var
+    # Web UI only (the image listens on 9001 by default,
+    # settings.json "port": "${PORT:9001}", "ip": "${IP:0.0.0.0}").
+    # No other port is published (the single-port policy, same as
+    # the other apps). The metrics endpoint is not enabled by
+    # default and no second port is needed.
+    ports:
+      - "18110:9001"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image runs as its own built-in
+    # "etherpad" user (uid 5001, gid 0, set in the image config)
+    # and the entrypoint is a thin wrapper that execs the node
+    # server directly (no privilege drop, no chown step). Setting
+    # user: 1000:1000 would run the server as a user the image
+    # was not built for, so the package leaves the image's own
+    # user alone (same reasoning as Adminer #28 / Gitea #5).
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config, and the image
+      # ships no curl, wget, python3 or nc — only node (verified
+      # live, see the research file) — so the probe is a node
+      # one-liner using only the runtime the image itself
+      # provides (the Dashy #12 pattern, which used the image's
+      # own node healthcheck script). GET / answers 200 with the
+      # pad index page once the server is up, before any login
+      # (no authentication is required by default). start_period
+      # is 60s; the server listens ~10s after start on a first
+      # boot.
+      test: ["CMD", "node", "-e", "require('http').get('http://127.0.0.1:9001/', function (res) { process.exit(res.statusCode === 200 ? 0 : 1); }).on('error', function () { process.exit(1); })"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18110
+    protocol: http

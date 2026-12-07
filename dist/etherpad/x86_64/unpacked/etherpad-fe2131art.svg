@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="#1d4ed8"/>
+  <path d="M200 112h144a16 16 0 0 1 16 16v280a16 16 0 0 1-16 16H200a16 16 0 0 1-16-16V128a16 16 0 0 1 16-16z" fill="#bfdbfe"/>
+  <path d="M152 152h144a16 16 0 0 1 16 16v240a16 16 0 0 1-16 16H152a16 16 0 0 1-16-16V168a16 16 0 0 1 16-16z" fill="#ffffff"/>
+  <rect x="168" y="200" width="112" height="16" rx="8" fill="#2563eb"/>
+  <rect x="168" y="236" width="136" height="16" rx="8" fill="#16a34a"/>
+  <rect x="168" y="272" width="96" height="16" rx="8" fill="#d97706"/>
+  <rect x="168" y="308" width="136" height="16" rx="8" fill="#2563eb"/>
+  <rect x="168" y="344" width="72" height="16" rx="8" fill="#16a34a"/>
+</svg>

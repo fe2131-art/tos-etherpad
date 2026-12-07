@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Etherpad TOS 7 Docker application.
+# File name MUST be: etherpad.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad 是为 TerraMaster NAS 打造的自托管实时协同编辑器。多人可同时用任意浏览器编辑同一文档，每位作者的文字以各自的颜色实时显示。基于 Etherpad 官方 Docker 镜像（Apache License 2.0）打包。默认无需登录：能访问本应用的人均可创建和编辑文档，请仅在可信网络中使用。管理员账户默认关闭，请按帮助页面的说明启用。"
+
+[zh-hk]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad 是為 TerraMaster NAS 打造的自託管即時協同編輯器。多人可同時用任何瀏覽器編輯同一文件，每位作者的文字以各自的顏色即時顯示。基於 Etherpad 官方 Docker 映像（Apache License 2.0）打包。預設無需登入：能存取本應用的人均可建立和編輯文件，請僅在可信網路中使用。管理員帳戶預設關閉，請按幫助頁面的說明啟用。"
+
+[en-us]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad is a self-hosted real-time collaborative editor for your TerraMaster NAS. Several people can edit the same pad at once from any browser, with each author's text shown live in their own colour. Packaged from the official Etherpad Docker image (Apache License 2.0). By default no login is required: anyone who can reach the app can create and edit pads, so keep it on your trusted network. The admin account is off by default; enable it as documented on the app's help page."
+
+[ko-kr]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad는 TerraMaster NAS를 위한 자체 호스팅 실시간 공동 편집기입니다. 여러 사람이 어떤 브라우저에서든 같은 패드를 동시에 편집할 수 있으며, 각 작성자의 텍스트가 각자의 색상으로 실시간 표시됩니다. 공식 Etherpad Docker 이미지(Apache License 2.0)를 기반으로 패키징되었습니다. 기본적으로 로그인이 필요 없습니다. 앱에 접근할 수 있는 사람은 누구나 패드를 만들고 편집할 수 있으므로, 신뢰할 수 있는 네트워크에서만 사용하세요. 관리자 계정은 기본적으로 비활성화되어 있습니다. 도움말 페이지의 안내에 따라 활성화하세요."
+
+[ja-jp]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad は TerraMaster NAS 向けのセルフホスト型リアルタイム共同編集エディタです。複数人が任意のブラウザから同じパッドを同時に編集でき、各著者の文字がそれぞれの色でリアルタイムに表示されます。公式 Etherpad Docker イメージ（Apache License 2.0）を基にパッケージ化しました。既定ではログイン不要です。アプリに到達できる人は誰でもパッドを作成・編集できるため、信頼できるネットワークでのみ使ってください。管理者アカウントは既定で無効です。ヘルプページの説明に従って有効化してください。"
+
+[de-de]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad ist ein selbst gehosteter Echtzeit-Editor für die gemeinsame Dokumentbearbeitung auf Ihrem TerraMaster NAS. Mehrere Personen können dasselbe Pad gleichzeitig in einem beliebigen Browser bearbeiten, wobei der Text jedes Autors live in seiner eigenen Farbe angezeigt wird. Paketiert aus dem offiziellen Etherpad-Docker-Image (Apache License 2.0). Standardmäßig ist keine Anmeldung erforderlich: Wer die App erreichen kann, kann Pads erstellen und bearbeiten. Nutzen Sie sie daher nur in Ihrem vertrauenswürdigen Netzwerk. Das Administratorkonto ist standardmäßig deaktiviert; aktivieren Sie es wie auf der Hilfeseite der App beschrieben."
+
+[fr-fr]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad est un éditeur collaboratif en temps réel auto-hébergé pour votre NAS TerraMaster. Plusieurs personnes peuvent modifier le même pad en même temps depuis n'importe quel navigateur, le texte de chaque auteur s'affichant en direct dans sa propre couleur. Package créé à partir de l'image Docker officielle Etherpad (licence Apache 2.0). Par défaut, aucune connexion n'est requise : toute personne pouvant atteindre l'application peut créer et modifier des pads. Gardez-la donc sur votre réseau de confiance. Le compte administrateur est désactivé par défaut ; activez-le comme indiqué sur la page d'aide de l'application."
+
+[it-it]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad è un editor collaborativo in tempo reale self-hosted per il tuo NAS TerraMaster. Più persone possono modificare lo stesso pad contemporaneamente da qualsiasi browser, con il testo di ciascun autore mostrato in diretta nel proprio colore. Pacchetto basato sull'immagine Docker ufficiale di Etherpad (licenza Apache 2.0). Per impostazione predefinita non è richiesto alcun login: chiunque possa raggiungere l'app può creare e modificare pad, quindi usala solo sulla tua rete fidata. L'account amministratore è disattivato per impostazione predefinita; attivalo come descritto nella pagina di aiuto dell'app."
+
+[es-es]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad es un editor colaborativo en tiempo real autohospedado para tu NAS TerraMaster. Varias personas pueden editar el mismo pad a la vez desde cualquier navegador, y el texto de cada autor se muestra en vivo con su propio color. Empaquetado desde la imagen Docker oficial de Etherpad (licencia Apache 2.0). Por defecto no se requiere inicio de sesión: cualquiera que pueda acceder a la app puede crear y editar pads, así que mantenla en tu red de confianza. La cuenta de administrador está desactivada por defecto; actívala como se describe en la página de ayuda de la aplicación."
+
+[hu-hu]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Az Etherpad egy önkiszolgáló, valós idejű közös szerkesztő TerraMaster NAS eszközökhöz. Többen egyszerre szerkeszthetik ugyanazt a padet bármely böngészőből, minden szerző szövege élőben, saját színnel jelenik meg. A hivatalos Etherpad Docker-kép (Apache License 2.0) alapján csomagolva. Alapértelmezés szerint nincs szükség bejelentkezésre: aki eléri az alkalmazást, létrehozhat és szerkeszthet padeket, ezért csak megbízható hálózaton használja. A rendszergazdai fiók alapértelmezés szerint ki van kapcsolva; az alkalmazás súgójában leírtak szerint kapcsolhatja be."
+
+[pl-pl]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad to samodzielnie hostowany edytor do współpracy w czasie rzeczywistym dla Twojego NAS-a TerraMaster. Wiele osób może jednocześnie edytować ten sam pad z dowolnej przeglądarki, a tekst każdego autora jest wyświetlany na żywo w jego własnym kolorze. Spakowano na podstawie oficjalnego obrazu Docker Etherpad (licencja Apache 2.0). Domyślnie logowanie nie jest wymagane: każdy, kto może dotrzeć do aplikacji, może tworzyć i edytować pady, dlatego używaj jej tylko w zaufanej sieci. Konto administratora jest domyślnie wyłączone; włącz je zgodnie z opisem na stronie pomocy aplikacji."
+
+[tr-tr]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad, TerraMaster NAS'ınız için kendi kendine barındırılan gerçek zamanlı ortak düzenleyicidir. Birden fazla kişi aynı pad'i herhangi bir tarayıcıdan aynı anda düzenleyebilir ve her yazarın metni kendi rengiyle canlı olarak gösterilir. Resmî Etherpad Docker görüntüsünden (Apache License 2.0) paketlenmiştir. Varsayılan olarak giriş gerekmez: uygulamaya ulaşabilen herkes pad oluşturup düzenleyebilir, bu yüzden yalnızca güvenilir ağınızda kullanın. Yönetici hesabı varsayılan olarak kapalıdır; uygulamanın yardım sayfasında anlatıldığı şekilde etkinleştirin."
+
+[ru-ru]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad — это самостоятельно размещаемый редактор для совместной работы в реальном времени для вашего NAS TerraMaster. Несколько человек могут одновременно редактировать один и тот же документ в любом браузере, причём текст каждого автора отображается вживую его собственным цветом. Собран из официального Docker-образа Etherpad (лицензия Apache 2.0). По умолчанию вход не требуется: любой, кто может получить доступ к приложению, может создавать и редактировать документы, поэтому используйте его только в доверенной сети. Учётная запись администратора по умолчанию отключена; включите её, как описано на странице справки приложения."
+
+[pt-pt]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "O Etherpad é um editor colaborativo em tempo real autoalojado para o seu NAS TerraMaster. Várias pessoas podem editar o mesmo pad ao mesmo tempo a partir de qualquer navegador, com o texto de cada autor apresentado em direto na sua própria cor. Empacotado a partir da imagem Docker oficial do Etherpad (licença Apache 2.0). Por predefinição, não é necessário iniciar sessão: qualquer pessoa que consiga aceder à aplicação pode criar e editar pads, por isso utilize-a apenas na sua rede de confiança. A conta de administrador está desativada por predefinição; ative-a conforme descrito na página de ajuda da aplicação."
+
+[cs-cz]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad je samostatně hostovaný editor pro spolupráci v reálném čase pro váš NAS TerraMaster. Několik lidí může současně upravovat stejný pad z libovolného prohlížeče, přičemž text každého autora se zobrazuje živě v jeho vlastní barvě. Zabaleno z oficiálního Docker obrazu Etherpad (licence Apache 2.0). Ve výchozím nastavení není přihlášení vyžadováno: kdokoli, kdo se k aplikaci dostane, může pady vytvářet a upravovat, proto ji používejte pouze ve své důvěryhodné síti. Účet správce je ve výchozím nastavení vypnutý; zapněte jej podle popisu na stránce nápovědy aplikace."
+
+[da-dk]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad er en selvhostet realtidseditor til samarbejde for din TerraMaster NAS. Flere personer kan redigere den samme pad samtidigt fra enhver browser, hvor hver forfatters tekst vises live i sin egen farve. Pakket fra det officielle Etherpad Docker-image (Apache License 2.0). Som standard kræves der ikke login: Alle, der kan nå appen, kan oprette og redigere pads, så brug den kun på dit betroede netværk. Administratorkontoen er som standard deaktiveret; aktivér den som beskrevet på appens hjælpeside."
+
+[nl-nl]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad is een zelfgehoste realtime-editor voor samenwerking voor uw TerraMaster NAS. Meerdere mensen kunnen dezelfde pad tegelijk bewerken vanuit elke browser, waarbij de tekst van elke auteur live in een eigen kleur wordt weergegeven. Verpakt vanuit de officiële Etherpad Docker-image (Apache License 2.0). Standaard is aanmelden niet vereist: iedereen die de app kan bereiken, kan pads maken en bewerken, dus gebruik de app alleen op uw vertrouwde netwerk. Het beheerdersaccount is standaard uitgeschakeld; schakel het in zoals beschreven op de helppagina van de app."
+
+[nb-no]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad er en selvhostet sanntidseditor for samarbeid for din TerraMaster NAS. Flere personer kan redigere den samme paden samtidig fra hvilken som helst nettleser, og hver forfatters tekst vises direkte i sin egen farge. Pakket fra det offisielle Etherpad Docker-imaget (Apache License 2.0). Som standard kreves det ikke innlogging: Alle som kan nå appen, kan opprette og redigere pader, så bruk den bare på ditt klarerte nettverk. Administratorkontoen er deaktivert som standard; aktiver den som beskrevet på appens hjelpeside."
+
+[sv-se]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad är en egenhostad realtidseditor för samarbete för din TerraMaster NAS. Flera personer kan redigera samma pad samtidigt från vilken webbläsare som helst, och varje författares text visas live i sin egen färg. Paketerad från den officiella Etherpad Docker-avbilden (Apache License 2.0). Som standard krävs ingen inloggning: Alla som kan nå appen kan skapa och redigera pads, så använd den bara på ditt betrodda nätverk. Administratörskontot är inaktiverat som standard; aktivera det enligt beskrivningen på appens hjälpsida."
+
+[el-gr]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Το Etherpad είναι ένας αυτοφιλοξενούμενος επεξεργαστής συνεργασίας σε πραγματικό χρόνο για το TerraMaster NAS σας. Πολλά άτομα μπορούν να επεξεργάζονται το ίδιο pad ταυτόχρονα από οποιοδήποτε πρόγραμμα περιήγησης, με το κείμενο κάθε συγγραφέα να εμφανίζεται ζωντανά στο δικό του χρώμα. Συσκευασμένο από την επίσημη εικόνα Docker του Etherpad (Άδεια Apache 2.0). Από προεπιλογή δεν απαιτείται σύνδεση: όποιος μπορεί να προσεγγίσει την εφαρμογή μπορεί να δημιουργεί και να επεξεργάζεται pad, γι' αυτό χρησιμοποιήστε το μόνο στο αξιόπιστο δίκτυό σας. Ο λογαριασμός διαχειριστή είναι απενεργοποιημένος από προεπιλογή. Ενεργοποιήστε τον όπως περιγράφεται στη σελίδα βοήθειας της εφαρμογής."
+
+[ro-ro]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad este un editor colaborativ în timp real, autogăzduit, pentru NAS-ul dumneavoastră TerraMaster. Mai multe persoane pot edita același pad în același timp din orice browser, textul fiecărui autor fiind afișat live în propria sa culoare. Împachetat din imaginea Docker oficială Etherpad (licența Apache 2.0). În mod implicit, nu este necesară autentificarea: oricine poate ajunge la aplicație poate crea și edita pad-uri, deci folosiți-o numai în rețeaua dumneavoastră de încredere. Contul de administrator este dezactivat în mod implicit; activați-l conform descrierii de pe pagina de ajutor a aplicației."
+
+[th-th]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad คือโปรแกรมแก้ไขเอกสารร่วมกันแบบเรียลไทม์ที่โฮสต์เองสำหรับ TerraMaster NAS ของคุณ หลายคนสามารถแก้ไขแพดเดียวกันพร้อมกันจากเบราว์เซอร์ใดก็ได้ โดยข้อความของผู้เขียนแต่ละคนจะแสดงสดด้วยสีของตนเอง บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Etherpad (Apache License 2.0) โดยค่าเริ่มต้นไม่ต้องเข้าสู่ระบบ ใครก็ตามที่เข้าถึงแอปได้สามารถสร้างและแก้ไขแพดได้ ดังนั้นโปรดใช้ในเครือข่ายที่เชื่อถือได้เท่านั้น บัญชีผู้ดูแลระบบปิดใช้งานโดยค่าเริ่มต้น โปรดเปิดใช้งานตามที่อธิบายไว้ในหน้าช่วยเหลือของแอป"
+
+[vi-vn]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad là trình chỉnh sửa cộng tác theo thời gian thực tự lưu trữ cho NAS TerraMaster của bạn. Nhiều người có thể cùng chỉnh sửa một pad từ bất kỳ trình duyệt nào, với văn bản của mỗi tác giả hiển thị trực tiếp bằng màu riêng của họ. Được đóng gói từ image Docker chính thức của Etherpad (Giấy phép Apache 2.0). Theo mặc định, không cần đăng nhập: bất kỳ ai có thể truy cập ứng dụng đều có thể tạo và chỉnh sửa pad, vì vậy chỉ sử dụng nó trên mạng đáng tin cậy của bạn. Tài khoản quản trị bị tắt theo mặc định; hãy bật nó như mô tả trên trang trợ giúp của ứng dụng."
+
+[id-id]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad adalah editor kolaboratif waktu nyata yang di-hosting sendiri untuk TerraMaster NAS Anda. Beberapa orang dapat mengedit pad yang sama secara bersamaan dari peramban apa pun, dengan teks setiap penulis ditampilkan langsung dalam warnanya sendiri. Dikemas dari citra Docker resmi Etherpad (Lisensi Apache 2.0). Secara default tidak perlu masuk: siapa pun yang dapat menjangkau aplikasi dapat membuat dan mengedit pad, jadi gunakan hanya di jaringan tepercaya Anda. Akun admin nonaktif secara default; aktifkan seperti yang dijelaskan di halaman bantuan aplikasi."
+
+[ar-sa]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad هو محرر تعاوني فوري مستضاف ذاتيًا لجهاز TerraMaster NAS الخاص بك. يمكن لعدة أشخاص تحرير نفس اللوحة في الوقت نفسه من أي متصفح، حيث يظهر نص كل مؤلف مباشرة بلونه الخاص. تم تجميعه من صورة Docker الرسمية لـ Etherpad (رخصة Apache 2.0). افتراضيًا لا يلزم تسجيل الدخول: يمكن لأي شخص يصل إلى التطبيق إنشاء اللوحات وتحريرها، لذا استخدمه فقط على شبكتك الموثوقة. حساب المسؤول معطل افتراضيًا؛ فعّله كما هو موضح في صفحة مساعدة التطبيق."
+
+[he-il]
+name = "Etherpad"
+auth = "fe2131-art"
+descript = "Etherpad הוא עורך שיתופי בזמן אמת באחסון עצמי עבור ה־NAS של TerraMaster. כמה אנשים יכולים לערוך את אותו pad בו־זמנית מכל דפדפן, כאשר הטקסט של כל מחבר מוצג בשידור חי בצבע משלו. נארז מתמונת ה־Docker הרשמית של Etherpad (רישיון Apache 2.0). כברירת מחדל אין צורך בהתחברות: כל מי שיכול להגיע לאפליקציה יכול ליצור ולערוך pads, לכן השתמשו בה רק ברשת המהימנה שלכם. חשבון המנהל כבוי כברירת מחדל; הפעילו אותו כמתואר בדף העזרה של האפליקציה."
